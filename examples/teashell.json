@@ -1,0 +1,57 @@
+{
+  "product": "Serum Mẫu",
+  "brand": "Serum Mẫu",
+  "goal": "Cho khách thấy kết cấu serum thật trên cổ tay và mời nhắn tin.",
+  "seconds": 15,
+  "voice": "Adam",
+  "style": "premium",
+  "music": true,
+  "domain": "skin",
+  "sources": [
+    "../baseline/work/v31/projects/fixture/a.mp4",
+    "../baseline/work/v31/projects/fixture/b.mp4"
+  ],
+  "lines": [
+    {
+      "id": "hook",
+      "text": "Một giọt serum trông thế nào?",
+      "actions": [
+        "B",
+        "C",
+        "G"
+      ]
+    },
+    {
+      "id": "show",
+      "text": "Tán nhẹ trên da",
+      "actions": [
+        "A"
+      ]
+    },
+    {
+      "id": "name",
+      "text": "Serum Serum Mẫu",
+      "actions": [
+        "E",
+        "F"
+      ]
+    },
+    {
+      "id": "cta",
+      "text": "Nhắn tin để tìm hiểu thêm",
+      "actions": [
+        "E",
+        "F",
+        "G",
+        "C"
+      ]
+    }
+  ],
+  "ordered": [
+    [
+      "B",
+      "A",
+      "E"
+    ]
+  ]
+}

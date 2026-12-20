@@ -1,0 +1,24 @@
+{
+  "product": "Dâu tây",
+  "brand": "Nội bộ · đánh giá trái cây",
+  "goal": "Giới thiệu dâu tây bằng hai góc nhìn, từ khi còn trên cây đến lúc chín đỏ. Không suy diễn nguồn gốc, cách trồng, chất lượng hay giá.",
+  "seconds": 15,
+  "voice": null,
+  "music": true,
+  "style": "clean",
+  "domain": "strawberry",
+  "sources": ["../var/public-eval/originals/fruit/32861267.webm", "../var/public-eval/originals/fruit/90120876.webm"],
+  "classes": {
+    "A": "a flower or small unripe green strawberry growing among leaves on the plant",
+    "B": "a red strawberry still growing on a plant among green leaves",
+    "C": "ripe red strawberries with green stems on a white plate or in a bowl",
+    "D": "a very close view of red berry skin and seeds filling the frame with no visible rim"
+  },
+  "lines": [
+    {"id":"hook","text":"Bạn thích dâu ở góc nào?","actions":["A","B","C","D"]},
+    {"id":"plant","text":"Từ trên cây","actions":["A","B"]},
+    {"id":"name","text":"Dâu tây","actions":["B","C","D"]},
+    {"id":"cta","text":"Nhắn tin để hỏi thêm","actions":["C","D"]}
+  ],
+  "ordered": []
+}

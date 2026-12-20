@@ -1,0 +1,61 @@
+{
+  "product": "Hộp nhạc cơ",
+  "brand": "Nội bộ · Hộp nhạc cơ",
+  "goal": "Giới thiệu bộ sưu tập hai cơ cấu hộp nhạc khác nhau. Nhấn chi tiết đĩa hay trục quay. Nhạc nền minh họa, không khẳng định đó là tiếng hộp nhạc thật.",
+  "domain": "hop-nhac",
+  "sources": [
+    "../var/public-eval/products/originals/sound/79018727.webm",
+    "../var/public-eval/products/originals/sound/177840214.webm"
+  ],
+  "seconds": 15,
+  "style": "clean",
+  "voice": null,
+  "music": true,
+  "classes": {
+    "A": "a round perforated metal disc inside a wooden music box viewed from above",
+    "B": "dark wooden museum display or lid of an antique music box",
+    "C": "a small exposed music mechanism with brass gear and metal cylinder on a light wooden table",
+    "D": "a hand adjusting a small music box mechanism on a light wood surface"
+  },
+  "lines": [
+    {
+      "id": "hook",
+      "text": "Bên trong chiếc hộp có gì?",
+      "actions": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "id": "detail",
+      "text": "Cận cảnh cơ cấu nhỏ",
+      "actions": [
+        "C",
+        "D"
+      ]
+    },
+    {
+      "id": "name",
+      "text": "Hộp nhạc cơ",
+      "actions": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "id": "cta",
+      "text": "Nhắn tin để chọn mẫu",
+      "actions": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    }
+  ],
+  "ordered": []
+}

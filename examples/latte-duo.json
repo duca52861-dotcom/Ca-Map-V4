@@ -1,0 +1,27 @@
+{
+  "product": "Latte đôi",
+  "brand": "Cà phê · thử nghiệm so sánh",
+  "goal": "Mời khách chọn giữa hai ly khác nhau. Cho thấy cách rót và hai thành phẩm ở hai câu cuối. Giữ thứ tự thời gian trong mỗi lần pha.",
+  "seconds": 15,
+  "domain": "latte",
+  "voice": null,
+  "music": true,
+  "style": "premium",
+  "sequence": {"min_sources": 2, "forward": true, "compare_last": true},
+  "sources": [
+    "../var/public-eval/originals/coffee/25955667.ogv",
+    "../var/public-eval/originals/coffee/25955671.ogv"
+  ],
+  "classes": {
+    "A": "a metal pitcher pours milk into a cup of coffee, the pitcher is visible",
+    "B": "the finished cup is shown with white latte art on top, no pitcher is visible"
+  },
+  "lines": [
+    {"id": "hook", "text": "Latte đôi", "actions": ["A", "B"]},
+    {"id": "pour", "text": "Rót sữa vào cà phê", "actions": ["A"]},
+    {"id": "demo", "text": "Từng nét, từng chút một", "actions": ["A"]},
+    {"id": "name", "text": "Bạn chọn ly này…", "min_frames": 55, "actions": ["B"]},
+    {"id": "cta", "text": "Hay ly này?", "actions": ["B"]}
+  ],
+  "ordered": []
+}

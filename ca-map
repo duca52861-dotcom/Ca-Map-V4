@@ -1,0 +1,8 @@
+#!/bin/zsh
+set -eu
+export PATH="/opt/homebrew/bin:/usr/local/bin:$PATH"
+cd "${0:A:h}"
+export CAMAP_RUNTIME="${CAMAP_RUNTIME:-$HOME/Library/Application Support/SubVox/Runtime}"
+export PYTHONDONTWRITEBYTECODE=1 HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1
+export TOKENIZERS_PARALLELISM=false OMP_NUM_THREADS=2 OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=2
+exec "$CAMAP_RUNTIME/.venv/bin/python" -s -B -m camap "$@"

@@ -1,0 +1,26 @@
+{
+  "product": "Đồng hồ cơ",
+  "brand": "Thử nghiệm nội bộ · Bộ máy",
+  "domain": "watch",
+  "goal": "Giới thiệu phần máy nhìn thấy qua nắp đáy, gợi sự tò mò về chuyển động của rotor. Giữ nguyên lời và không nêu thông số.",
+  "sources": [
+    "../var/public-eval/products/originals/watch/138336212.webm",
+    "../var/public-eval/products/originals/watch/138380574.webm"
+  ],
+  "seconds": 15,
+  "voice": null,
+  "music": true,
+  "style": "premium",
+  "classes": {
+    "A": "a wristwatch viewed from behind with the metal bracelet covering the middle of its back",
+    "B": "a watch with the back fully exposed and the striped half-moon rotor clearly visible through the glass",
+    "C": "the exposed back of a watch showing the smaller gears and rings without the striped rotor covering the center"
+  },
+  "lines": [
+    {"id":"hook","text":"Có gì sau mặt số?","actions":["A","B","C"]},
+    {"id":"detail","text":"Nhìn qua nắp đáy","actions":["B","C"]},
+    {"id":"name","text":"Đồng hồ cơ","actions":["A","B","C"]},
+    {"id":"cta","text":"Nhắn tin để xem kỹ hơn","actions":["B","C"]}
+  ],
+  "ordered": []
+}

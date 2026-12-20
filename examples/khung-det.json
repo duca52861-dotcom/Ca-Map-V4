@@ -1,0 +1,61 @@
+{
+  "product": "Khung dệt thủ công",
+  "brand": "Nội bộ · Khung dệt thủ công",
+  "goal": "Giới thiệu lớp trải nghiệm khung dệt, từ không gian xưởng tới các sợi chỉ thật. Không hứa học xong trong thời gian cụ thể.",
+  "domain": "khung-det",
+  "sources": [
+    "../var/public-eval/products/originals/craft/24986151.ogv",
+    "../var/public-eval/products/originals/craft/25013191.ogv"
+  ],
+  "seconds": 15,
+  "style": "clean",
+  "voice": null,
+  "music": true,
+  "classes": {
+    "A": "wide bright view of a person at a large wooden handloom, whole frame in view",
+    "B": "a close view of parallel threads or woven cloth stretched across a wooden loom",
+    "C": "close up on hands moving the weaving shuttle among taut threads",
+    "D": "a wide dim interior of a small weaving workshop with a person under a bright overhead light"
+  },
+  "lines": [
+    {
+      "id": "hook",
+      "text": "Tấm vải bắt đầu từ đâu?",
+      "actions": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "id": "detail",
+      "text": "Nhìn gần từng sợi chỉ",
+      "actions": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "name",
+      "text": "Khung dệt thủ công",
+      "actions": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "id": "cta",
+      "text": "Nhắn tin để hỏi lịch học",
+      "actions": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    }
+  ],
+  "ordered": []
+}

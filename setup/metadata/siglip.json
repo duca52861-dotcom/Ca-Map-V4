@@ -1,0 +1,1 @@
+{"repo": "onnx-community/siglip2-base-patch16-224-ONNX", "revision": "dedd1e35000301332db9d8d769b3c0f9d5af72ad", "files": {"config.json": 435, "text_model_quantized.onnx": 283438275, "vision_model_quantized.onnx": 94553333, "preprocessor_config.json": 394, "quantize_config.json": 310, "special_tokens_map.json": 636, "tokenizer.json": 34363039, "tokenizer_config.json": 47240}}

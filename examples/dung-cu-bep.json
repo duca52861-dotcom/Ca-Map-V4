@@ -1,0 +1,60 @@
+{
+  "product": "Dụng cụ bếp",
+  "brand": "Nội bộ · Dụng cụ bếp",
+  "goal": "Giới thiệu hai dụng cụ khác nhau trong bộ sưu tập đồ bếp qua cách đặt lưỡi mở hộp và ép nước cam. Không hứa về hiệu suất hay vật liệu.",
+  "domain": "dung-cu-bep",
+  "sources": [
+    "../var/public-eval/originals/kitchen/18014653.ogv",
+    "../var/public-eval/originals/kitchen/152159652.webm"
+  ],
+  "seconds": 15,
+  "style": "clean",
+  "voice": null,
+  "music": true,
+  "classes": {
+    "A": "a tin can and a black handheld opener in a wider view before contact",
+    "B": "the cutting wheel of a can opener gripping the metal rim of a food can in close view",
+    "C": "a person using a tall manual citrus press above a clear cup on an outdoor table",
+    "D": "very close view of the opened circular metal lid with can opener at the edge"
+  },
+  "lines": [
+    {
+      "id": "hook",
+      "text": "Góc bếp của bạn còn thiếu gì?",
+      "actions": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "id": "detail",
+      "text": "Đổi sang ép cam",
+      "actions": [
+        "C"
+      ]
+    },
+    {
+      "id": "name",
+      "text": "Dụng cụ bếp",
+      "actions": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "id": "cta",
+      "text": "Nhắn tin để chọn món",
+      "actions": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    }
+  ],
+  "ordered": []
+}

@@ -1,0 +1,23 @@
+{
+  "product": "Bộ sưu tập Tourbillon",
+  "brand": "Thử nghiệm nội bộ · Mặt số tương phản",
+  "domain": "tourbillon",
+  "goal": "So hai mẫu đồng hồ qua mặt số sáng và tối, làm nổi bật chuyển động lộ máy. Không coi hai mặt đồng hồ là cùng một mẫu.",
+  "sources": [
+    "../var/public-eval/products/originals/watch/10324942.ogv",
+    "../var/public-eval/products/originals/watch/30797371.webm"
+  ],
+  "seconds": 15, "style": "premium", "music": true, "voice": null,
+  "classes": {
+    "A": "an extreme close view of a light champagne or cream watch dial with a circular opening exposing gears",
+    "B": "a dark blue or black watch dial with white hands and a small exposed circular movement, pale yellow background"
+  },
+  "lines": [
+    {"id":"hook","text":"Bạn chọn mặt số nào?","actions":["A","B"]},
+    {"id":"detail","text":"Tông sáng","actions":["A"]},
+    {"id":"dark","text":"Hay sắc xanh đậm?","actions":["B"]},
+    {"id":"name","text":"Bộ sưu tập Tourbillon","actions":["A","B"]},
+    {"id":"cta","text":"Nhắn tin để xem từng mẫu","actions":["A","B"]}
+  ],
+  "ordered": []
+}

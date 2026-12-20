@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="ca-map" content="{{token}}">
+<link rel="icon" href="/static/fin.svg"><title>Cá Mập · Phòng dựng</title>
+<link rel="stylesheet" href="/static/studio.css"><script src="/static/studio.js" defer></script>
+</head>
+<body>
+<header>
+  <div class="brand"><svg width="36" height="34" viewBox="0 0 40 36" aria-hidden="true"><path fill="currentColor" d="M1 28C14 23 19 10 17 3c9 2 17 11 17 21l5 1c-7 5-13 6-20 4C10 26 6 31 1 28Z"/><path fill="#111617" d="M21 9c5 3 8 8 8 13l-5-1c0-4 0-7-3-12Z"/></svg>Cá Mập <span>V4</span></div>
+  <span class="tag">PHÒNG DỰNG</span>
+  <div class="telemetry" id="machine"></div>
+  <button id="new" class="primary">＋ Tạo dự án</button>
+</header>
+<main>
+  <aside>
+    <div class="bar"><h2>Dự án</h2><span id="count"></span></div>
+    <div id="list" class="list"></div>
+    <details id="lab"><summary>Kiểm thử tự chủ</summary><div id="studies"></div></details>
+    <div class="queue">
+      <h3>Hàng đợi chung</h3>
+      <p id="running"></p>
+      <button id="start" class="soft">Chạy ngay</button>
+      <button id="idle">Chạy khi máy rảnh</button>
+      <button id="stop" hidden>Dừng hàng đợi</button>
+    </div>
+  </aside>
+  <article>
+    <div class="bar top"><div><div id="kind" class="tag"></div><h1 id="title">Phòng dựng</h1></div><div class="line"><button id="revise" hidden>Sửa lời</button><button id="pause" hidden>Tạm dừng</button></div></div>
+    <div id="stage">
+      <div id="screen"><video id="movie" controls playsinline preload="metadata"></video>
+        <div id="empty"><div class="glyph">◫</div><p>Chưa có bản dựng</p><small>Các cảnh có hình đã xác minh sẽ xuất hiện ở đây.</small></div>
+      </div>
+      <div id="brief">
+        <div id="state" class="pill"></div><p id="goal"></p>
+        <div class="stats" id="stats"></div>
+        <h3>Kiểm định</h3><div id="issues"></div>
+        <div id="versions"></div><div class="links"><a id="open" target="_blank" rel="noopener" hidden>Mở video ↗</a><a id="edit" hidden>Tải mốc dựng</a><button id="compare" hidden>So với cảnh gốc</button></div>
+        <button id="check" hidden>Ghi xác nhận sau khi xem</button>
+        <button id="accept" class="primary" hidden>Duyệt bản giao</button>
+      </div>
+    </div>
+    <div class="bar"><h2>Mốc dựng</h2><span id="duration"></span></div>
+    <div id="cuts"></div>
+    <p class="sub" id="caption"></p>
+  </article>
+  <section class="agents">
+    <div class="bar"><h2>Đội dựng</h2><span>04</span></div>
+    <div id="roles"></div>
+    <div class="bar"><h2>Nhật ký</h2><button id="refresh" aria-label="Làm mới">↻</button></div>
+    <div id="log"></div>
+    <button id="research" hidden>Đề xuất cải tiến</button>
+  </section>
+</main>
+<dialog id="evidence" aria-labelledby="evidenceTitle">
+  <div class="bar"><h2 id="evidenceTitle">Đối chiếu hình</h2><button id="closeEvidence" aria-label="Đóng đối chiếu">✕</button></div>
+  <select id="whichCut" aria-label="Cảnh cần đối chiếu"></select>
+  <p id="evidenceNote" role="status"></p>
+  <div id="sheets" hidden>
+    <figure><figcaption id="sourceLabel"></figcaption><div><img id="sourceSheet" alt="Sáu hình lấy trên cảnh nguồn"></div></figure>
+    <figure id="alignedRow" hidden><figcaption id="alignedLabel"></figcaption><div><img id="alignedSheet" alt="Cảnh gốc chỉ trong thời gian đang kiểm"></div></figure>
+    <figure><figcaption id="previewLabel"></figcaption><div><img id="previewSheet" alt="Sáu hình giải mã từ MP4"></div></figure>
+    <div class="bar"><span class="sub" id="sourceId"></span><button class="soft" id="viewCut">Xem đoạn này</button></div>
+  </div>
+</dialog>
+<dialog id="changes"><form id="reviseForm">
+  <div class="bar"><h1>Sửa lời và giọng</h1><button type="button" id="cancelRevise" aria-label="Đóng">✕</button></div>
+  <p class="sub">Giữ nguyên clip gốc và yêu cầu về hình. Lưu sẽ tạo phiên bản mới, dừng lượt cũ và thu hồi duyệt trước đó.</p>
+  <label>Mục tiêu<input id="revGoal" maxlength="300" required></label><div id="copyLines"></div>
+  <label>Giọng đọc<select id="revVoice"><option value="">Chỉ nhạc và chữ</option>{% for v in voices %}<option>{{v}}</option>{% endfor %}</select></label>
+  <div class="bar"><p id="revError" role="alert"></p><button class="primary" type="submit">Lưu phiên bản mới</button></div>
+</form></dialog>
+<dialog id="dialog">
+<form id="create">
+  <div class="bar"><h1>Giao việc mới</h1><button type="button" id="close" aria-label="Đóng">✕</button></div>
+  <p class="sub">Các clip được đọc tại chỗ. Chỉ chọn thư mục chứa trực tiếp video của cùng một sản phẩm.</p>
+  <label>Thư mục nguồn<div class="line"><input name="folder" id="folder" required placeholder="/Users/…/Video sản phẩm"><button type="button" id="pick">Chọn…</button></div></label>
+  <div class="fields">
+  <label>Tên sản phẩm<input name="product" required maxlength="60" placeholder="Tên trên nhãn"></label>
+  <label>Nhóm hình<select name="domain" id="domain"><option value="skin">Serum và mỹ phẩm</option><option value="auto">Tấm phủ kính xe</option><option value="other">Sản phẩm khác</option></select></label>
+  </div>
+  <label>Mục tiêu<input name="goal" required maxlength="260" value="Chứng minh cách dùng bằng hình thật và mời khách nhắn tin"></label>
+  <label>Câu mở<input name="hook" required maxlength="90" value="Một giọt serum trông thế nào?"></label>
+  <label>Câu minh họa thao tác<input name="demo" required maxlength="90" value="Tán nhẹ trên da"></label>
+  <div class="fields"><label>Phối clip<select name="mix" id="mix"><option value="2">Ít nhất hai clip gốc</option><option value="1">Cho phép một clip</option></select></label>
+  <label>Trình tự trong mỗi clip<select name="forward" id="forward"><option value="yes">Theo thời gian</option><option value="no">Cho phép đảo cảnh</option></select></label></div>
+  <label id="custom" hidden>Mô tả động tác thực sự có trong hình<input name="action" maxlength="140" placeholder="Ví dụ, bàn tay kéo khóa ba lô"></label>
+  <label>Câu mời cuối<input name="cta" required maxlength="90" value="Nhắn tin để tìm hiểu thêm"></label>
+  <div class="fields"><label>Giọng đọc<select name="voice"><option value="">Chỉ nhạc và chữ</option>{% for v in voices %}<option>{{v}}</option>{% endfor %}</select></label>
+  <label>Thời lượng<select name="seconds"><option>15</option><option>20</option><option>25</option><option>30</option></select></label></div>
+  <p class="sub">Tên sản phẩm và ba câu trên sẽ được khóa. Tạo dự án chỉ thêm vào hàng đợi cục bộ.</p>
+  <div class="bar"><p id="error" role="alert"></p><button class="primary" type="submit">Thêm vào hàng đợi</button></div>
+</form>
+</dialog>
+<div id="notice" role="status" hidden></div>
+</body></html>

@@ -1,0 +1,192 @@
+{
+  "briefs": 20,
+  "unique_sources": 44,
+  "public_sources": 44,
+  "total_seconds": 1409.841,
+  "products": {
+    "dâu tây": {
+      "assets": [
+        "244152a44cee0163f4838219133d5cf143e79f2e22d4ff95aa6117ab8c5bc27a",
+        "63d78ef9124e25058ea77f11ef74c329f30b90a4ce6b486d5830bcf50d469f55"
+      ],
+      "seconds": 29.284,
+      "goal": "Giới thiệu dâu tây bằng hai góc nhìn, từ khi còn trên cây đến lúc chín đỏ. Không suy diễn nguồn gốc, cách trồng, chất lượng hay giá.",
+      "voice": null
+    },
+    "đồng hồ cơ": {
+      "assets": [
+        "92f94438686ee6c03cdfbe0f9687f8f7cc227f46a663c1cb186babab5e13772b",
+        "d4e11b2e9da1f9e02166e1193c0d71ca587e21d2f635b58427509bce549c0b21"
+      ],
+      "seconds": 25.12,
+      "goal": "Giới thiệu phần máy nhìn thấy qua nắp đáy, gợi sự tò mò về chuyển động của rotor. Giữ nguyên lời và không nêu thông số.",
+      "voice": null
+    },
+    "lắp ráp điện thoại": {
+      "assets": [
+        "166960f8bb54048a53b23fd7855e4e1d03f4be2dc7f6cb68622b905198a6b89d",
+        "9f1df90978a735f1836cf36777075e959bef20ba63b4546fb0feec38fb731dec",
+        "b05516c69091afd95c53e19762586da7c60f307e98af0ba2721a57171ae661e0",
+        "f97511c20c7f803c129226cbfaea81b32e174920cef4e31fe6d7fad5d6186c9d"
+      ],
+      "seconds": 157.578,
+      "goal": "Giới thiệu dịch vụ lắp ráp qua hình máy móc trong xưởng. Dùng góc rộng để nhận ra dây chuyền và góc gần để chỉ rõ thao tác của tay máy. Không hứa về năng suất hoặc chất lượng.",
+      "voice": null
+    },
+    "máy khâu cổ": {
+      "assets": [
+        "3314679f8ef148d4251bd023e47a521fafafeaa98d7046434444105118f0cea2",
+        "7d8dc374e88f2831d74704f309483ef88334b0210b998a0d8cc6c8fe9c4a541f"
+      ],
+      "seconds": 67.869,
+      "goal": "Mời khách xem bộ sưu tập máy khâu cổ, lấy chuyển động của kim trên vải làm minh chứng. Phân biệt các mẫu trong bộ sưu tập.",
+      "voice": null
+    },
+    "bộ sưu tập tourbillon": {
+      "assets": [
+        "3f666c6b8fcfeaa325c8e3af18fbabd383583affb11b07fb42995daaacd7ebf3",
+        "f2faee7024b559de95f4f243353b4d63d4a35d03e7e198e60266ea9deaf0bb44"
+      ],
+      "seconds": 109.2,
+      "goal": "So hai mẫu đồng hồ qua mặt số sáng và tối, làm nổi bật chuyển động lộ máy. Không coi hai mặt đồng hồ là cùng một mẫu.",
+      "voice": null
+    },
+    "đồ đồng thủ công": {
+      "assets": [
+        "17dcd4908dc14d6e1392d3ca9950a4789dae9cd0286e7cdac2a322359b3b0211",
+        "2fdaae25fac6f4d0b4846e01a9a309e4452a79b6d3745d4807e050d9a3a117f8"
+      ],
+      "seconds": 29.556,
+      "goal": "Giới thiệu hai mẫu vật dụng bằng đồng qua dáng chân đế, miệng bình và cách mở nắp. Không gán cả hai mẫu cho cùng một nhà sản xuất.",
+      "voice": null
+    },
+    "dịch vụ in 3d": {
+      "assets": [
+        "9671db872b052c498349e3b6a5bb549c73aa5cdd9f2e6f5adab8dba26d6a0268",
+        "d947c237512a16e7b891911fc2553b230490a6ed7a1b2a0376a9cf2a3a7bab01"
+      ],
+      "seconds": 37.292,
+      "goal": "Giới thiệu hai ví dụ tạo mẫu trên bàn in. Cho thấy chi tiết lớn dần. Không cam kết chất liệu, tốc độ, độ bền hay giá.",
+      "voice": null
+    },
+    "máy giặt qua các thời kỳ": {
+      "assets": [
+        "7c0b7254e0d23cd8836c961862029848f3d364765d7dddf737101d71db3d9205",
+        "d2d451a7d75024074c4c83781efe7838ddc2d385abd7a564ed4a40f7295ac74c"
+      ],
+      "seconds": 122.921,
+      "goal": "Mời xem trưng bày về máy giặt. Đối chiếu trống giặt cơ quay tay ngoài trời với mẫu cửa trước trong nhà. Không gán hiệu năng cho sản phẩm.",
+      "voice": null
+    },
+    "táo": {
+      "assets": [
+        "044ce9feecc4d204284906e522b2f43f18a269175791265f2f31b9459338c573",
+        "2c5b736d26c749261df0bffd02c8db56a2fe0b5827506bda57cc0fc4752c216b",
+        "683f69dd84ad116b0d7d0bc6bdfa5adc3ee43dbe4e5eb269a72a4c5256d41513"
+      ],
+      "seconds": 72.55,
+      "goal": "Giới thiệu táo qua vườn cây, thao tác gọt và mặt cắt. Các clip minh họa riêng, không khẳng định giống, xuất xứ hay thời gian bảo quản.",
+      "voice": null
+    },
+    "bộ thực hành bánh xe": {
+      "assets": [
+        "9b01f57fefffbfb4f3a5a2061fa083dd46b140d667e84d48b039a6cb60fc9759",
+        "e4036f3c962cb967eb1ea6082c51c2ed8ce4939129980233fe94376e314ab7bb"
+      ],
+      "seconds": 57.056,
+      "goal": "Mời tìm hiểu bài thực hành chuyển động của bánh xe với hai góc máy. Không tuyên bố độ an toàn, hiệu quả hay kết quả vật lý.",
+      "voice": null
+    },
+    "máy pha cà phê": {
+      "assets": [
+        "5e3701e9a1d0caa489016d208cc66270048eddbc5bb2d0ccb0a3b26a419ce3b9",
+        "ee0bb23e2805796a9ca5f0b5a4167850d2c156425b2b23e919b7e05b9714e3d6"
+      ],
+      "seconds": 76.711,
+      "goal": "Mời tìm hiểu hai kiểu máy pha qua hai cách lấy cà phê vào cốc. Không quy kết hương vị, công suất, nhãn hiệu hoặc giá.",
+      "voice": null
+    },
+    "dụng cụ bếp": {
+      "assets": [
+        "5227e9031e1cfe490e636b27df7871a10c0ce74d4742da905051f085426b5090",
+        "9e9553c2fabf414e9ae242385def550198ae0f08a6909b5aca72f3fbd3fe631f"
+      ],
+      "seconds": 54.631,
+      "goal": "Giới thiệu hai dụng cụ khác nhau trong bộ sưu tập đồ bếp qua cách đặt lưỡi mở hộp và ép nước cam. Không hứa về hiệu suất hay vật liệu.",
+      "voice": null
+    },
+    "sô cô la": {
+      "assets": [
+        "c0619624023785307753d06ba1a409d04ef2dc716ef29a2147060885605cd134",
+        "c121dbdfe638eaa69dfe19cd91a1c98da529023e090a02ff6a159789fc306a0f"
+      ],
+      "seconds": 115.405,
+      "goal": "Mời xem hai cách làm đồ ngọt, làm thủ công và làm theo dây chuyền. Không diễn giải đây là hai công đoạn của cùng loại kẹo.",
+      "voice": null
+    },
+    "bộ trái cây hai màu": {
+      "assets": [
+        "3adee8c0df608a0922dbf4bf882d5ffdbf9ab80a9e83ca8fa7be1907d5ebebf9",
+        "fa4a6684ba42fe98b56358519a8d2898cf0f0142ff324a3d5dc85582eb0dcd5a"
+      ],
+      "seconds": 29.763,
+      "goal": "Giới thiệu thanh long ruột chưa bổ và những quả chanh vàng. Nhấn tương phản màu sắc, không nêu giống, nơi trồng, giá hay lợi ích sức khỏe.",
+      "voice": null
+    },
+    "trải nghiệm pha cà phê": {
+      "assets": [
+        "529bfc00f3d43a2333099217e77d5ed47a48e480018edab10964d4d3811a60bc",
+        "85c49f236372084fbe95400b8e6686dc76bcab3946bc2907419132196dc61bd5",
+        "960f5eff9d1f7b4f67ce8490b4851414f4ae8d9f03a40c2a4707f0cd1d9970eb"
+      ],
+      "seconds": 88.899,
+      "goal": "Mời xem nhiều kiểu pha và thưởng thức cà phê. Tách bạch từng ví dụ. Không tự nhận đây là một quy trình duy nhất hoặc quảng bá nhãn hiệu trong clip.",
+      "voice": null
+    },
+    "học liệu vườn nho": {
+      "assets": [
+        "16bc888d5c0af89dccd4a7a11c5b6dc60b6e108a7f21cb4600121e1ce1a3112d",
+        "65dcce2355df2ce24dbc149a43c48f3a2706a4e062b6fed177e36c662647b57b"
+      ],
+      "seconds": 41.699,
+      "goal": "Giới thiệu bài học bằng mô hình 3D về vườn nho và thao tác thu hoạch. Ghi rõ đây là hình minh họa, không quảng cáo sản phẩm rượu.",
+      "voice": null
+    },
+    "hộp nhạc cơ": {
+      "assets": [
+        "38c60c259b90713660d243aa306518de00ead9e9d2505175c4f877060c1f4ddc",
+        "ddfa882b3d068d03ebbeb4ba9998e83a08ebe30cca71d3b8a2134642152c4ab6"
+      ],
+      "seconds": 105.768,
+      "goal": "Giới thiệu bộ sưu tập hai cơ cấu hộp nhạc khác nhau. Nhấn chi tiết đĩa hay trục quay. Nhạc nền minh họa, không khẳng định đó là tiếng hộp nhạc thật.",
+      "voice": null
+    },
+    "khung dệt thủ công": {
+      "assets": [
+        "1e0453fe582967c51c9dc9c8aa1372689b4a9def7659faa2d4cac028995623a3",
+        "c8b52b86d6adfdc1268eebb3fe9e6b4e35311c2ad71e613268d82a999a22e8fa"
+      ],
+      "seconds": 87.208,
+      "goal": "Giới thiệu lớp trải nghiệm khung dệt, từ không gian xưởng tới các sợi chỉ thật. Không hứa học xong trong thời gian cụ thể.",
+      "voice": null
+    },
+    "lớp guitar điện": {
+      "assets": [
+        "a4cd70e62b8c47310e9dea41f8b025e18e0b6938c5a6f6e3b27e1a49b6c16aff",
+        "dc58ad5bb0cb2c253c2ddac68fcd4afcd42cda6b12325f49c17a827ccf63e475"
+      ],
+      "seconds": 60.082,
+      "goal": "Giới thiệu buổi học guitar điện bằng góc toàn cây đàn và cận tay trên phím đàn. Chỉ dùng hình, không nêu tên, không khẳng định người trong clip là giảng viên hoặc đại diện.",
+      "voice": null
+    },
+    "xưởng chế tạo tự động": {
+      "assets": [
+        "e91a1f7c4bc1dcee20e1f4904ed668aad29d0ef4a2cd5e58509945f28609cdaa",
+        "f295e7da2560326c34b09c8843c08a1ad04c14bd0553f157e7c6eb18a21aeb24"
+      ],
+      "seconds": 41.249,
+      "goal": "Mời xem hai trạm minh họa riêng biệt, một trạm gắp đặt và một máy in 3D. Chỉ mô tả chuyển động thấy được, không nhận sở hữu xưởng, không khẳng định hai trạm nối cùng dây chuyền. Tránh cảnh tiêu đề và màn kết.",
+      "voice": null
+    }
+  }
+}

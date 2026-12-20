@@ -1,0 +1,57 @@
+{
+  "product": "Bộ trái cây hai màu",
+  "brand": "Nội bộ · Bộ trái cây hai màu",
+  "goal": "Giới thiệu thanh long ruột chưa bổ và những quả chanh vàng. Nhấn tương phản màu sắc, không nêu giống, nơi trồng, giá hay lợi ích sức khỏe.",
+  "domain": "trai-cay",
+  "sources": [
+    "../var/public-eval/originals/fruit/58488681.webm",
+    "../var/public-eval/originals/fruit/82141251.webm"
+  ],
+  "seconds": 15,
+  "style": "clean",
+  "voice": null,
+  "music": true,
+  "classes": {
+    "A": "a single bright pink dragon fruit with green tips rotating on black, viewed from the side",
+    "B": "a cluster of yellow lemons in close-up with the box mostly out of frame",
+    "C": "a wide view of a cardboard crate full of yellow lemons with its edges visible"
+  },
+  "lines": [
+    {
+      "id": "hook",
+      "text": "Bạn chọn màu nào?",
+      "actions": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "detail",
+      "text": "Chanh vàng trong thùng",
+      "actions": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "name",
+      "text": "Bộ trái cây hai màu",
+      "actions": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "cta",
+      "text": "Nhắn tin chọn loại quả",
+      "actions": [
+        "A",
+        "B",
+        "C"
+      ]
+    }
+  ],
+  "ordered": []
+}

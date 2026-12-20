@@ -1,0 +1,61 @@
+{
+  "product": "Táo",
+  "brand": "Nội bộ · Táo",
+  "goal": "Giới thiệu táo qua vườn cây, thao tác gọt và mặt cắt. Các clip minh họa riêng, không khẳng định giống, xuất xứ hay thời gian bảo quản.",
+  "domain": "tao",
+  "sources": [
+    "../var/public-eval/originals/fruit/80648660.webm",
+    "../var/public-eval/products/originals/fruit/56208488.webm",
+    "../var/public-eval/originals/fruit/49374604.webm"
+  ],
+  "seconds": 15,
+  "style": "clean",
+  "voice": null,
+  "music": true,
+  "classes": {
+    "A": "wide orchard view showing rows of trees and people harvesting",
+    "B": "a red and yellow apple still covered in peel on a manual peeling machine",
+    "C": "a partly or fully peeled apple rotating on a coring tool, thin strips of skin coming away",
+    "D": "stationary cut side of half an apple facing the camera against a neutral background"
+  },
+  "lines": [
+    {
+      "id": "hook",
+      "text": "Bạn hay ăn táo kiểu nào?",
+      "actions": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "id": "detail",
+      "text": "Xem cách gọt xoắn",
+      "actions": [
+        "C"
+      ]
+    },
+    {
+      "id": "name",
+      "text": "Táo",
+      "actions": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "id": "cta",
+      "text": "Nhắn tin để hỏi thêm",
+      "actions": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    }
+  ],
+  "ordered": []
+}

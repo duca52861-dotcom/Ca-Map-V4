@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="vi"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="ca-map" content="{{token}}"><title>Cá Mập · Phòng chấm mù</title>
+<link rel="icon" href="/static/fin.svg"><link rel="stylesheet" href="/static/study.css">
+<script src="/static/study.js" defer></script></head>
+<body><main>
+<header><b>CÁ MẬP　 /　 PHÒNG CHẤM MÙ</b><span>{{ pairs|length }} cặp đã khóa</span></header>
+<h1>Chọn bản dựng thuyết phục hơn</h1>
+<p>Xem cả hai bản có tiếng. Chấm từng tiêu chí từ 1 (yếu) đến 5 (rất tốt). Mỗi người chấm độc lập một lần cho mỗi cặp.</p>
+<form id="vote" data-key="{{key}}">
+<div class="row">
+<label>Sản phẩm<select id="pair">{% for id,name in pairs.items() %}<option value="{{id}}">{{name}}</option>{% endfor %}</select></label>
+<label>Mã người xem<input id="judge" required maxlength="80" autocomplete="off" placeholder="Dùng cùng một mã cho mọi cặp"></label></div>
+<div class="row">
+{% for side in 'AB' %}
+<section><h2>Bản {{side}}</h2><video id="{{side}}" controls playsinline preload="metadata"></video>
+{% for key in ["Ý bán","Bằng chứng","Nhịp dựng","Âm thanh","Chữ trên hình"] %}
+<label class="rate">{{key}}<select required data-side="{{side}}" aria-label="Bản {{side}}, {{key}}"><option value="">Điểm</option>
+{% for n in range(1,6) %}<option>{{n}}</option>{% endfor %}</select></label>{% endfor %}</section>
+{% endfor %}
+</div>
+<fieldset><legend>Lựa chọn của bạn</legend>{% for id,name in [('A','Bản A'),('draw','Ngang nhau'),('B','Bản B')] %}
+<label><input type="radio" required name="choice" value="{{id}}"> {{name}}</label>{% endfor %}</fieldset>
+<footer><button>Ghi phiếu tại máy</button><output aria-live="polite"></output></footer>
+</form></main></body></html>

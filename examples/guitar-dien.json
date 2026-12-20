@@ -1,0 +1,60 @@
+{
+  "product": "Lớp guitar điện",
+  "brand": "Nội bộ · Lớp guitar điện",
+  "goal": "Giới thiệu buổi học guitar điện bằng góc toàn cây đàn và cận tay trên phím đàn. Chỉ dùng hình, không nêu tên, không khẳng định người trong clip là giảng viên hoặc đại diện.",
+  "domain": "guitar-dien",
+  "sources": [
+    "../var/public-eval/products/originals/sound/82996694.ogv",
+    "../var/public-eval/products/originals/sound/82996960.webm"
+  ],
+  "seconds": 15,
+  "style": "clean",
+  "voice": null,
+  "music": true,
+  "classes": {
+    "A": "wider straight-on view of a standing guitarist holding a cream electric guitar with the head visible",
+    "B": "very close view of one hand pressing strings along the dark guitar neck, the head out of frame",
+    "C": "a close view of the picking hand on the pale guitar body and pickups",
+    "D": "low angle view from below looking up toward the standing guitarist and ceiling"
+  },
+  "lines": [
+    {
+      "id": "hook",
+      "text": "Hai tay chơi đàn thế nào?",
+      "actions": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "id": "detail",
+      "text": "Nhìn gần bàn tay bấm phím",
+      "actions": [
+        "B"
+      ]
+    },
+    {
+      "id": "name",
+      "text": "Lớp guitar điện",
+      "actions": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "id": "cta",
+      "text": "Nhắn tin để hỏi lịch học",
+      "actions": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    }
+  ],
+  "ordered": []
+}

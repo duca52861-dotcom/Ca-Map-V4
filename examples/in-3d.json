@@ -1,0 +1,61 @@
+{
+  "product": "Dịch vụ in 3D",
+  "brand": "Nội bộ · Dịch vụ in 3D",
+  "goal": "Giới thiệu hai ví dụ tạo mẫu trên bàn in. Cho thấy chi tiết lớn dần. Không cam kết chất liệu, tốc độ, độ bền hay giá.",
+  "domain": "in-3d",
+  "sources": [
+    "../var/public-eval/products/originals/electronics/157566263.webm",
+    "../var/public-eval/products/originals/electronics/201648467.webm"
+  ],
+  "seconds": 15,
+  "style": "clean",
+  "voice": null,
+  "music": true,
+  "classes": {
+    "A": "black linked shapes just beginning to form on the printer bed below a white nozzle",
+    "B": "curved black links with yellow details rising in a row on a build plate",
+    "C": "a shallow pale grey printed surface on a dark printer bed",
+    "D": "tall pale sculptural parts rising from a broad base, surrounded by a 3D printer"
+  },
+  "lines": [
+    {
+      "id": "hook",
+      "text": "Một mô hình bắt đầu từ đâu?",
+      "actions": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "id": "detail",
+      "text": "Nhìn từng lớp thành hình",
+      "actions": [
+        "B",
+        "D"
+      ]
+    },
+    {
+      "id": "name",
+      "text": "Dịch vụ in 3D",
+      "actions": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "id": "cta",
+      "text": "Gửi mẫu để trao đổi",
+      "actions": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    }
+  ],
+  "ordered": []
+}

@@ -1,0 +1,61 @@
+{
+  "product": "Bộ thực hành bánh xe",
+  "brand": "Nội bộ · Bộ thực hành bánh xe",
+  "goal": "Mời tìm hiểu bài thực hành chuyển động của bánh xe với hai góc máy. Không tuyên bố độ an toàn, hiệu quả hay kết quả vật lý.",
+  "domain": "xe-dap",
+  "sources": [
+    "../var/public-eval/products/originals/bike/40513436.ogv",
+    "../var/public-eval/products/originals/bike/41513296.ogv"
+  ],
+  "seconds": 15,
+  "style": "clean",
+  "voice": null,
+  "music": true,
+  "classes": {
+    "A": "front wheel of an upside down bicycle beside a wooden guide, other wheel visible to the left",
+    "B": "side-on bicycle with colored diagrams or direction arrows overlaying the moving wheel",
+    "C": "a top down view centered on one bicycle wheel and a wooden frame, black borders on either side",
+    "D": "a top down view of the wheel with bright directional arrows drawn on screen"
+  },
+  "lines": [
+    {
+      "id": "hook",
+      "text": "Nhìn bánh xe từ hai phía",
+      "actions": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "id": "detail",
+      "text": "Đổi sang góc nhìn từ trên",
+      "actions": [
+        "C",
+        "D"
+      ]
+    },
+    {
+      "id": "name",
+      "text": "Bộ thực hành bánh xe",
+      "actions": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "id": "cta",
+      "text": "Nhắn tin để hỏi về bài học",
+      "actions": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    }
+  ],
+  "ordered": []
+}

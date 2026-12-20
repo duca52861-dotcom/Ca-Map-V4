@@ -1,0 +1,61 @@
+{
+  "product": "Máy pha cà phê",
+  "brand": "Nội bộ · Máy pha cà phê",
+  "goal": "Mời tìm hiểu hai kiểu máy pha qua hai cách lấy cà phê vào cốc. Không quy kết hương vị, công suất, nhãn hiệu hoặc giá.",
+  "domain": "may-pha",
+  "sources": [
+    "../var/public-eval/originals/coffee/10106794.ogv",
+    "../var/public-eval/originals/coffee/19180848.ogv"
+  ],
+  "seconds": 15,
+  "style": "clean",
+  "voice": null,
+  "music": true,
+  "classes": {
+    "A": "a metal mug under the silver spout with no visible liquid stream",
+    "B": "liquid visibly flowing from the dispenser into a stainless steel mug",
+    "C": "a blue ceramic cup with a thin stream of coffee pouring in from a compact machine",
+    "D": "a blue cup filled with a thick light brown foam layer under a small machine"
+  },
+  "lines": [
+    {
+      "id": "hook",
+      "text": "Bạn chọn chiếc cốc nào?",
+      "actions": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "id": "detail",
+      "text": "Nhìn dòng cà phê chảy",
+      "actions": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "name",
+      "text": "Máy pha cà phê",
+      "actions": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "id": "cta",
+      "text": "Nhắn tin để xem mẫu máy",
+      "actions": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    }
+  ],
+  "ordered": []
+}

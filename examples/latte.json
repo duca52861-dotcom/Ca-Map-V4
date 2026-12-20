@@ -1,0 +1,56 @@
+{
+  "product": "Latte art",
+  "brand": "Thử nội bộ · Cà phê",
+  "goal": "Thử bố cục dọc khi nguồn nằm ngang. Giới thiệu cách rót tạo hình trên ly latte, mời người xem chọn họa tiết. Không gắn nhãn hiệu, giá hay công dụng.",
+  "seconds": 15,
+  "domain": "latte",
+  "voice": null,
+  "music": true,
+  "style": "premium",
+  "sources": [
+    "../var/public-eval/originals/coffee/25955667.ogv",
+    "../var/public-eval/originals/coffee/25955671.ogv"
+  ],
+  "classes": {
+    "A": "a jug pouring a thin stream of milk into coffee before a shape appears",
+    "B": "a milk pitcher moving side to side and drawing white patterns on coffee",
+    "C": "a cup with a finished leaf or flower pattern in milk foam",
+    "D": "a cup of plain coffee without a pattern"
+  },
+  "lines": [
+    {
+      "id": "hook",
+      "text": "Một chiếc lá hay một bông hoa?",
+      "actions": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "demo",
+      "text": "Rót sữa, tạo hình trên mặt cà phê",
+      "actions": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "id": "name",
+      "text": "Latte art",
+      "actions": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "cta",
+      "text": "Bạn chọn hình nào?",
+      "actions": [
+        "B",
+        "C"
+      ]
+    }
+  ],
+  "ordered": []
+}

@@ -1,0 +1,24 @@
+{
+  "product": "Máy khâu cổ",
+  "brand": "Thử nghiệm nội bộ · May mặc",
+  "domain": "sewing",
+  "goal": "Mời khách xem bộ sưu tập máy khâu cổ, lấy chuyển động của kim trên vải làm minh chứng. Phân biệt các mẫu trong bộ sưu tập.",
+  "sources": [
+    "../var/public-eval/products/originals/tools/37812319.webm",
+    "../var/public-eval/products/originals/tools/75157700.webm"
+  ],
+  "seconds": 15, "style": "premium", "music": true, "voice": null,
+  "classes": {
+    "A": "side view of an ornate black sewing machine with gold decoration on its arm",
+    "B": "hands guiding pink fabric directly underneath a moving sewing machine needle",
+    "C": "the iron pedal, wheel and legs of a vintage sewing machine table",
+    "D": "a dark vintage sewing machine over a bare wooden work surface with no pink cloth"
+  },
+  "lines": [
+    {"id":"hook","text":"Nhớ tiếng máy ngày xưa?","actions":["A","B","C","D"]},
+    {"id":"detail","text":"Từng mũi kim trên vải","actions":["B"]},
+    {"id":"name","text":"Máy khâu cổ","actions":["A","D"]},
+    {"id":"cta","text":"Hẹn xem bộ sưu tập","actions":["A","C","D"]}
+  ],
+  "ordered": []
+}

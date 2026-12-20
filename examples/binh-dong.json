@@ -1,0 +1,60 @@
+{
+  "product": "Đồ đồng thủ công",
+  "brand": "Nội bộ · Đồ đồng thủ công",
+  "goal": "Giới thiệu hai mẫu vật dụng bằng đồng qua dáng chân đế, miệng bình và cách mở nắp. Không gán cả hai mẫu cho cùng một nhà sản xuất.",
+  "domain": "binh-dong",
+  "sources": [
+    "../var/public-eval/products/originals/kitchen/181645089.webm",
+    "../var/public-eval/products/originals/kitchen/182008606.webm"
+  ],
+  "seconds": 15,
+  "style": "clean",
+  "voice": null,
+  "music": true,
+  "classes": {
+    "A": "small shiny copper bowl with a foot on a bright windowsill, viewed from the side",
+    "B": "a hand holding the rim of a polished copper bowl near the window",
+    "C": "a wide round dark vessel with gold trim seen from above, its mouth open",
+    "D": "a large flat circular metal lid covering all or part of the vessel"
+  },
+  "lines": [
+    {
+      "id": "hook",
+      "text": "Bạn thích dáng nào hơn?",
+      "actions": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "id": "detail",
+      "text": "Nhìn gần miệng bình",
+      "actions": [
+        "C"
+      ]
+    },
+    {
+      "id": "name",
+      "text": "Đồ đồng thủ công",
+      "actions": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "id": "cta",
+      "text": "Nhắn tin để xem từng mẫu",
+      "actions": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    }
+  ],
+  "ordered": []
+}

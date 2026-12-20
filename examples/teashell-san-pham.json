@@ -1,0 +1,76 @@
+{
+  "product": "Serum Mẫu",
+  "brand": "Serum Mẫu",
+  "goal": "Mở bằng cận cảnh ống nhỏ giọt hoặc chai serum trong nắng. Cho thấy giọt trên cổ tay rồi mới tán. Giữ rõ hình sản phẩm khi mời khách nhắn tin hỏi cách dùng. Không hứa hiệu quả.",
+  "seconds": 15,
+  "domain": "teashell_product",
+  "voice": null,
+  "music": true,
+  "style": "premium",
+  "picture_check": true,
+  "sequence": {
+    "min_sources": 2,
+    "forward": true,
+    "compare_last": true
+  },
+  "sources": [
+    "../baseline/work/v31/projects/fixture/a.mp4",
+    "../baseline/work/v31/projects/fixture/b.mp4"
+  ],
+  "classes": {
+    "A": "a fingertip visibly moves across a bare wrist, spreading wet serum",
+    "B": "a clear glass pipette dispenses liquid directly onto a bare wrist",
+    "C": "a clear glass pipette over the mouth of an open brown bottle",
+    "D": "a black carton or a closed brown serum bottle displayed against a bright white background",
+    "E": "a single dropper bottle standing on a rock in golden light or in silhouette",
+    "F": "a bare wrist held still next to the bottle, no fingertip rubbing",
+    "G": "a dark end screen, trees, or abstract bubbles with no product in view"
+  },
+  "lines": [
+    {
+      "id": "hook",
+      "text": "Serum đặc hay lỏng?",
+      "actions": [
+        "C",
+        "E"
+      ]
+    },
+    {
+      "id": "drop",
+      "text": "Nhỏ serum lên cổ tay",
+      "actions": [
+        "B"
+      ]
+    },
+    {
+      "id": "spread",
+      "text": "Tán nhẹ bằng đầu ngón tay",
+      "actions": [
+        "A"
+      ]
+    },
+    {
+      "id": "name",
+      "text": "Serum Serum Mẫu",
+      "actions": [
+        "D",
+        "E"
+      ],
+      "min_frames": 48
+    },
+    {
+      "id": "cta",
+      "text": "Nhắn tin để hỏi cách dùng",
+      "actions": [
+        "D",
+        "E"
+      ]
+    }
+  ],
+  "ordered": [
+    [
+      "B",
+      "A"
+    ]
+  ]
+}

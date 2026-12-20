@@ -1,0 +1,61 @@
+{
+  "product": "Trải nghiệm pha cà phê",
+  "brand": "Nội bộ · Trải nghiệm pha cà phê",
+  "goal": "Mời xem nhiều kiểu pha và thưởng thức cà phê. Tách bạch từng ví dụ. Không tự nhận đây là một quy trình duy nhất hoặc quảng bá nhãn hiệu trong clip.",
+  "domain": "pha-ca-phe",
+  "sources": [
+    "../var/public-eval/originals/coffee/103444475.webm",
+    "../var/public-eval/originals/coffee/61813797.ogv",
+    "../var/public-eval/originals/coffee/145944646.webm"
+  ],
+  "seconds": 15,
+  "style": "clean",
+  "voice": null,
+  "music": true,
+  "classes": {
+    "A": "a bright overhead view of a grinder or a glass coffee vessel on a work surface",
+    "B": "a glass siphon coffee maker with a small flame or glowing light against a dark red background",
+    "C": "a hand pouring a narrow stream from a long metal spout into a small white cup",
+    "D": "a mug seen from above with a spoon and light coffee foam, sugar dissolving"
+  },
+  "lines": [
+    {
+      "id": "hook",
+      "text": "Cà phê có bao nhiêu cách pha?",
+      "actions": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "id": "detail",
+      "text": "Nhìn gần bình pha thủy tinh",
+      "actions": [
+        "B"
+      ]
+    },
+    {
+      "id": "name",
+      "text": "Trải nghiệm pha cà phê",
+      "actions": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "id": "cta",
+      "text": "Nhắn tin để hỏi lịch",
+      "actions": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    }
+  ],
+  "ordered": []
+}

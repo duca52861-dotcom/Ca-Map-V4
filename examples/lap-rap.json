@@ -1,0 +1,29 @@
+{
+  "product": "Lắp ráp điện thoại",
+  "brand": "Thử nghiệm nội bộ · Lắp ráp",
+  "goal": "Giới thiệu dịch vụ lắp ráp qua hình máy móc trong xưởng. Dùng góc rộng để nhận ra dây chuyền và góc gần để chỉ rõ thao tác của tay máy. Không hứa về năng suất hoặc chất lượng.",
+  "domain": "assembly",
+  "sources": [
+    "../var/public-eval/products/originals/electronics/75045146.webm",
+    "../var/public-eval/products/originals/electronics/75045179.webm",
+    "../var/public-eval/products/originals/electronics/75045219.webm",
+    "../var/public-eval/products/originals/electronics/75045388.webm"
+  ],
+  "seconds": 15,
+  "style": "clean",
+  "voice": null,
+  "music": true,
+  "classes": {
+    "A": "a human operator visible behind a pale blue robotic arm at a factory workbench",
+    "B": "close frontal view inside the dark inspection station with two black lens units and small blue lights",
+    "C": "a wide view through machine rails showing two or more robot assembly cells side by side",
+    "D": "a light robotic arm moving above a tray inside a single station with a red bin at lower left"
+  },
+  "lines": [
+    {"id":"hook","text":"Bên trong một dây chuyền","actions":["A","B","C","D"]},
+    {"id":"detail","text":"Theo từng nhịp tay máy","actions":["D"]},
+    {"id":"name","text":"Lắp ráp điện thoại","actions":["A","B","C"]},
+    {"id":"cta","text":"Nhắn tin để trao đổi","actions":["B","C","D"]}
+  ],
+  "ordered": []
+}

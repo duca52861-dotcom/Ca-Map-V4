@@ -1,0 +1,61 @@
+{
+  "product": "Học liệu vườn nho",
+  "brand": "Nội bộ · Học liệu vườn nho",
+  "goal": "Giới thiệu bài học bằng mô hình 3D về vườn nho và thao tác thu hoạch. Ghi rõ đây là hình minh họa, không quảng cáo sản phẩm rượu.",
+  "domain": "vuon-nho",
+  "sources": [
+    "../var/public-eval/products/originals/market/61976594.ogv",
+    "../var/public-eval/products/originals/market/62114448.ogv"
+  ],
+  "seconds": 15,
+  "style": "clean",
+  "voice": null,
+  "music": true,
+  "classes": {
+    "A": "an animated vineyard with rows of grapevines seen from a high wide angle against a warm sunset",
+    "B": "computer animation travelling low between rows of vines, looking at trunks and leaves",
+    "C": "a low polygon human figure leaning over a vine in a 3D animation under a light blue sky",
+    "D": "two computer rendered figures working by grape vines, viewed from below"
+  },
+  "lines": [
+    {
+      "id": "hook",
+      "text": "Thử bước vào vườn nho 3D",
+      "actions": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "id": "detail",
+      "text": "Minh họa cảnh thu hoạch",
+      "actions": [
+        "C",
+        "D"
+      ]
+    },
+    {
+      "id": "name",
+      "text": "Học liệu vườn nho",
+      "actions": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "id": "cta",
+      "text": "Nhắn tin để xem bài mẫu",
+      "actions": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    }
+  ],
+  "ordered": []
+}

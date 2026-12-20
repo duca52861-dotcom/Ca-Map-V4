@@ -1,0 +1,61 @@
+{
+  "product": "Xưởng chế tạo tự động",
+  "brand": "Nội bộ · Xưởng chế tạo tự động",
+  "goal": "Mời xem hai trạm minh họa riêng biệt, một trạm gắp đặt và một máy in 3D. Chỉ mô tả chuyển động thấy được, không nhận sở hữu xưởng, không khẳng định hai trạm nối cùng dây chuyền. Tránh cảnh tiêu đề và màn kết.",
+  "domain": "xuong-tu-dong",
+  "sources": [
+    "../var/public-eval/products/originals/goods/50067859.ogv",
+    "../var/public-eval/products/originals/electronics/32300985.webm"
+  ],
+  "seconds": 15,
+  "style": "clean",
+  "voice": null,
+  "music": true,
+  "classes": {
+    "A": "white industrial robot arm extended over a round metallic table picking or placing small items",
+    "B": "white industrial robot parked to the right of small rectangular objects on a circular metal platform",
+    "C": "front view of a dark enclosed 3D printer around a lit horizontal printing bed",
+    "D": "close shot of a pale white 3D printed component sitting on a rectangular build plate",
+    "E": "a black end screen with a white logo or a web address and no machine visible"
+  },
+  "lines": [
+    {
+      "id": "hook",
+      "text": "Bạn muốn xem trạm nào trước?",
+      "actions": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "id": "detail",
+      "text": "Theo dõi tay máy gắp đặt",
+      "actions": [
+        "A"
+      ]
+    },
+    {
+      "id": "name",
+      "text": "Xưởng chế tạo tự động",
+      "actions": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "id": "cta",
+      "text": "Nhắn tin để tìm hiểu",
+      "actions": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    }
+  ],
+  "ordered": []
+}

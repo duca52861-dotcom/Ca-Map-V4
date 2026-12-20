@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="vi"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="ca-map" content="{{token}}"><title>Cá Mập · Chấm bản dựng tự chủ</title>
+<link rel="icon" href="/static/fin.svg"><link rel="stylesheet" href="/static/study.css">
+<script src="/static/evaluate.js" defer></script></head>
+<body><main>
+<header><b>CÁ MẬP　 /　 CHẤM ĐỘC LẬP</b><span>{{ films|length }} bản đã khóa</span></header>
+{% if films %}
+<h1>Bản dựng có thuyết phục bạn?</h1>
+<p>Xem trọn video có tiếng. Từng người chấm độc lập từ 1 (yếu) đến 5 (rất tốt). Mỗi mã chỉ chấm một lần trên mỗi video.</p>
+<form id="vote">
+<div class="row"><label>Bản dựng<select id="film">{% for id in films %}<option value="{{id}}">Video {{loop.index}} · {{id[:6]}}</option>{% endfor %}</select></label>
+<label>Mã người xem<input id="judge" required maxlength="80" autocomplete="off" placeholder="Dùng cùng một mã cho mọi bản"></label></div>
+<div class="row"><section><video id="movie" controls playsinline></video></section>
+<section>{% for key in ["Ý bán","Bằng chứng","Nhịp dựng","Âm thanh","Chữ trên hình"] %}
+<label class="rate">{{key}}<select required data-score><option value="">Điểm</option>
+{% for n in range(1,6) %}<option>{{n}}</option>{% endfor %}</select></label>{% endfor %}</section></div>
+<fieldset><legend>Có lỗi bắt buộc như sai sản phẩm, mất chữ hoặc lời lệch hình?</legend>
+<label><input type="radio" name="error" value="yes" required> Có lỗi</label>
+<label><input type="radio" name="error" value="no" required> Không thấy lỗi</label></fieldset>
+<footer><button>Ghi phiếu tại máy</button><output aria-live="polite"></output></footer></form>
+{% else %}
+<h1>Chưa có bản đủ điều kiện chấm</h1><p>Video sẽ xuất hiện sau khi bản giao vượt qua kiểm định và được khóa dấu tệp. Bản có người chọn hoặc sửa hộ sẽ bị loại.</p>
+{% endif %}
+</main></body></html>

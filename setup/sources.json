@@ -1,0 +1,425 @@
+[
+  {
+    "group": "vlm4",
+    "path": "models/vlm4/chat_template.jinja",
+    "repo": "mlx-community/Qwen3.5-4B-4bit",
+    "revision": "0e7ffd5c629ef7719d4cbc04069232580bfa9d9c",
+    "remote": "chat_template.jinja",
+    "bytes": 7756,
+    "sha256": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715"
+  },
+  {
+    "group": "vlm4",
+    "path": "models/vlm4/config.json",
+    "repo": "mlx-community/Qwen3.5-4B-4bit",
+    "revision": "0e7ffd5c629ef7719d4cbc04069232580bfa9d9c",
+    "remote": "config.json",
+    "bytes": 3366,
+    "sha256": "f3efc81b2ea8d96a45301037d3ccccbcccdef44a961845c87f286aaddbc6eaaa"
+  },
+  {
+    "group": "vlm4",
+    "path": "models/vlm4/model.safetensors",
+    "repo": "mlx-community/Qwen3.5-4B-4bit",
+    "revision": "0e7ffd5c629ef7719d4cbc04069232580bfa9d9c",
+    "remote": "model.safetensors",
+    "bytes": 3034300695,
+    "sha256": "5fb9acd0246866381cf8c5c354c6db1019f6498eec4ccb4f5edcc71ffeacb2db"
+  },
+  {
+    "group": "vlm4",
+    "path": "models/vlm4/model.safetensors.index.json",
+    "repo": "mlx-community/Qwen3.5-4B-4bit",
+    "revision": "0e7ffd5c629ef7719d4cbc04069232580bfa9d9c",
+    "remote": "model.safetensors.index.json",
+    "bytes": 101944,
+    "sha256": "52e534c41f7b97708329c85f762e5882bf48bd5955a422c6ae74eba321e6048a"
+  },
+  {
+    "group": "vlm4",
+    "path": "models/vlm4/preprocessor_config.json",
+    "repo": "mlx-community/Qwen3.5-4B-4bit",
+    "revision": "0e7ffd5c629ef7719d4cbc04069232580bfa9d9c",
+    "remote": "preprocessor_config.json",
+    "bytes": 390,
+    "sha256": "27225450ac9c6529872ee1924fcb0962ff5634834f817040f444118116f4e516"
+  },
+  {
+    "group": "vlm4",
+    "path": "models/vlm4/processor_config.json",
+    "repo": "mlx-community/Qwen3.5-4B-4bit",
+    "revision": "0e7ffd5c629ef7719d4cbc04069232580bfa9d9c",
+    "remote": "processor_config.json",
+    "bytes": 1300,
+    "sha256": "14932921ca485d458a04dafd8069fbb0a4505622a48208d19ed247115801385b"
+  },
+  {
+    "group": "vlm4",
+    "path": "models/vlm4/tokenizer.json",
+    "repo": "mlx-community/Qwen3.5-4B-4bit",
+    "revision": "0e7ffd5c629ef7719d4cbc04069232580bfa9d9c",
+    "remote": "tokenizer.json",
+    "bytes": 19989343,
+    "sha256": "87a7830d63fcf43bf241c3c5242e96e62dd3fdc29224ca26fed8ea333db72de4"
+  },
+  {
+    "group": "vlm4",
+    "path": "models/vlm4/tokenizer_config.json",
+    "repo": "mlx-community/Qwen3.5-4B-4bit",
+    "revision": "0e7ffd5c629ef7719d4cbc04069232580bfa9d9c",
+    "remote": "tokenizer_config.json",
+    "bytes": 1139,
+    "sha256": "e98f1901ac6f0adff67b1d540bfa0c36ac1a0cf59eb72ed78146ef89aafa1182"
+  },
+  {
+    "group": "vlm4",
+    "path": "models/vlm4/video_preprocessor_config.json",
+    "repo": "mlx-community/Qwen3.5-4B-4bit",
+    "revision": "0e7ffd5c629ef7719d4cbc04069232580bfa9d9c",
+    "remote": "video_preprocessor_config.json",
+    "bytes": 385,
+    "sha256": "7768af27c1fafa9cc9011c1dc20067e03f8915e03b63504550e11d5066986d13"
+  },
+  {
+    "group": "vlm4",
+    "path": "models/vlm4/vocab.json",
+    "repo": "mlx-community/Qwen3.5-4B-4bit",
+    "revision": "0e7ffd5c629ef7719d4cbc04069232580bfa9d9c",
+    "remote": "vocab.json",
+    "bytes": 6722759,
+    "sha256": "ce99b4cb2983d118806ce0a8b777a35b093e2000a503ebde25853284c9dfa003"
+  },
+  {
+    "group": "vlm2",
+    "path": "models/vlm2/chat_template.jinja",
+    "repo": "mlx-community/Qwen3.5-2B-4bit",
+    "revision": "674aaa7240b91e8012fcad5d791b7dfe5ba90207",
+    "remote": "chat_template.jinja",
+    "bytes": 7755,
+    "sha256": "273d8e0e683b885071fb17e08d71e5f2a5ddfb5309756181681de4f5a1822d80"
+  },
+  {
+    "group": "vlm2",
+    "path": "models/vlm2/config.json",
+    "repo": "mlx-community/Qwen3.5-2B-4bit",
+    "revision": "674aaa7240b91e8012fcad5d791b7dfe5ba90207",
+    "remote": "config.json",
+    "bytes": 3113,
+    "sha256": "beb7fc5a6e0405fe332821cf1a8ef7b69bb390a8c8933171647de5579debf949"
+  },
+  {
+    "group": "vlm2",
+    "path": "models/vlm2/model.safetensors",
+    "repo": "mlx-community/Qwen3.5-2B-4bit",
+    "revision": "674aaa7240b91e8012fcad5d791b7dfe5ba90207",
+    "remote": "model.safetensors",
+    "bytes": 1722271785,
+    "sha256": "713fe7e5d3c3965f7106b0d0ee17615f7869c23c8d327996df8c1196fbcf07d5"
+  },
+  {
+    "group": "vlm2",
+    "path": "models/vlm2/model.safetensors.index.json",
+    "repo": "mlx-community/Qwen3.5-2B-4bit",
+    "revision": "674aaa7240b91e8012fcad5d791b7dfe5ba90207",
+    "remote": "model.safetensors.index.json",
+    "bytes": 81722,
+    "sha256": "8294c05cca7d53a6c33e3db2b379539bd296d054e0b689711b16b6ac93c7e49d"
+  },
+  {
+    "group": "vlm2",
+    "path": "models/vlm2/preprocessor_config.json",
+    "repo": "mlx-community/Qwen3.5-2B-4bit",
+    "revision": "674aaa7240b91e8012fcad5d791b7dfe5ba90207",
+    "remote": "preprocessor_config.json",
+    "bytes": 390,
+    "sha256": "27225450ac9c6529872ee1924fcb0962ff5634834f817040f444118116f4e516"
+  },
+  {
+    "group": "vlm2",
+    "path": "models/vlm2/processor_config.json",
+    "repo": "mlx-community/Qwen3.5-2B-4bit",
+    "revision": "674aaa7240b91e8012fcad5d791b7dfe5ba90207",
+    "remote": "processor_config.json",
+    "bytes": 1300,
+    "sha256": "14932921ca485d458a04dafd8069fbb0a4505622a48208d19ed247115801385b"
+  },
+  {
+    "group": "vlm2",
+    "path": "models/vlm2/tokenizer.json",
+    "repo": "mlx-community/Qwen3.5-2B-4bit",
+    "revision": "674aaa7240b91e8012fcad5d791b7dfe5ba90207",
+    "remote": "tokenizer.json",
+    "bytes": 19989343,
+    "sha256": "87a7830d63fcf43bf241c3c5242e96e62dd3fdc29224ca26fed8ea333db72de4"
+  },
+  {
+    "group": "vlm2",
+    "path": "models/vlm2/tokenizer_config.json",
+    "repo": "mlx-community/Qwen3.5-2B-4bit",
+    "revision": "674aaa7240b91e8012fcad5d791b7dfe5ba90207",
+    "remote": "tokenizer_config.json",
+    "bytes": 1139,
+    "sha256": "e98f1901ac6f0adff67b1d540bfa0c36ac1a0cf59eb72ed78146ef89aafa1182"
+  },
+  {
+    "group": "vlm2",
+    "path": "models/vlm2/video_preprocessor_config.json",
+    "repo": "mlx-community/Qwen3.5-2B-4bit",
+    "revision": "674aaa7240b91e8012fcad5d791b7dfe5ba90207",
+    "remote": "video_preprocessor_config.json",
+    "bytes": 385,
+    "sha256": "7768af27c1fafa9cc9011c1dc20067e03f8915e03b63504550e11d5066986d13"
+  },
+  {
+    "group": "vlm2",
+    "path": "models/vlm2/vocab.json",
+    "repo": "mlx-community/Qwen3.5-2B-4bit",
+    "revision": "674aaa7240b91e8012fcad5d791b7dfe5ba90207",
+    "remote": "vocab.json",
+    "bytes": 6722759,
+    "sha256": "ce99b4cb2983d118806ce0a8b777a35b093e2000a503ebde25853284c9dfa003"
+  },
+  {
+    "group": "siglip",
+    "path": "models/siglip/config.json",
+    "repo": "onnx-community/siglip2-base-patch16-224-ONNX",
+    "revision": "dedd1e35000301332db9d8d769b3c0f9d5af72ad",
+    "remote": "config.json",
+    "bytes": 435,
+    "sha256": "e43a9f7692d3819886a82cb2097048258d444f123c67d37ec825f9345b019cf2"
+  },
+  {
+    "group": "siglip",
+    "path": "models/siglip/text_model_quantized.onnx",
+    "repo": "onnx-community/siglip2-base-patch16-224-ONNX",
+    "revision": "dedd1e35000301332db9d8d769b3c0f9d5af72ad",
+    "remote": "onnx/text_model_int8.onnx",
+    "bytes": 283438275,
+    "sha256": "3a0603d3a00c05a80a6ded4743c16aaac7b1e62cdcc7e362e7ce418659b96400"
+  },
+  {
+    "group": "siglip",
+    "path": "models/siglip/vision_model_quantized.onnx",
+    "repo": "onnx-community/siglip2-base-patch16-224-ONNX",
+    "revision": "dedd1e35000301332db9d8d769b3c0f9d5af72ad",
+    "remote": "onnx/vision_model_quantized.onnx",
+    "bytes": 94553333,
+    "sha256": "5f2b401c1a4fc095702a5d45348e17ad46c4f87064085365b43c6e8eaa5c0070"
+  },
+  {
+    "group": "siglip",
+    "path": "models/siglip/preprocessor_config.json",
+    "repo": "onnx-community/siglip2-base-patch16-224-ONNX",
+    "revision": "dedd1e35000301332db9d8d769b3c0f9d5af72ad",
+    "remote": "preprocessor_config.json",
+    "bytes": 394,
+    "sha256": "9b36b57ebaf20f09bf4c22100ccc21877ea6bfe5aead0c00c59f8af8ccefacfc"
+  },
+  {
+    "group": "siglip",
+    "path": "models/siglip/quantize_config.json",
+    "repo": "onnx-community/siglip2-base-patch16-224-ONNX",
+    "revision": "dedd1e35000301332db9d8d769b3c0f9d5af72ad",
+    "remote": "quantize_config.json",
+    "bytes": 310,
+    "sha256": "9b60b5877b9a1687b5cddbc06124a974cb7536af9dbf5295279bf73c3823170c"
+  },
+  {
+    "group": "siglip",
+    "path": "models/siglip/special_tokens_map.json",
+    "repo": "onnx-community/siglip2-base-patch16-224-ONNX",
+    "revision": "dedd1e35000301332db9d8d769b3c0f9d5af72ad",
+    "remote": "special_tokens_map.json",
+    "bytes": 636,
+    "sha256": "baec30ea10906f16adb8c18af7a34023002c1746542612b8b41c9f09e1351351"
+  },
+  {
+    "group": "siglip",
+    "path": "models/siglip/tokenizer.json",
+    "repo": "onnx-community/siglip2-base-patch16-224-ONNX",
+    "revision": "dedd1e35000301332db9d8d769b3c0f9d5af72ad",
+    "remote": "tokenizer.json",
+    "bytes": 34363039,
+    "sha256": "cb9140fae3ac5122c972d37adf83e1248471a38147ad76f8215c8872c6fd8322"
+  },
+  {
+    "group": "siglip",
+    "path": "models/siglip/tokenizer_config.json",
+    "repo": "onnx-community/siglip2-base-patch16-224-ONNX",
+    "revision": "dedd1e35000301332db9d8d769b3c0f9d5af72ad",
+    "remote": "tokenizer_config.json",
+    "bytes": 47240,
+    "sha256": "7c3a247599e741bceba1a3fe0285aea88d1044dc1fad2caa1e48cdd9fd25f630"
+  },
+  {
+    "group": "voice",
+    "path": "models/vietnamese/v3/onnx_update/vieneu_backbone_shared.data",
+    "repo": "pnnbao-ump/VieNeu-TTS-v3-Turbo",
+    "revision": "b5daee790bf7f94da74232259b4d8388dd2b80a7",
+    "remote": "onnx_update/vieneu_backbone_shared.data",
+    "bytes": 415319040,
+    "sha256": "c7c072193db33d0542457e2612c7272c44c4279d1cafaf0aa4c379964911db2f"
+  },
+  {
+    "group": "voice",
+    "path": "models/vietnamese/v3/onnx_update/vieneu_v3_heads.npz",
+    "repo": "pnnbao-ump/VieNeu-TTS-v3-Turbo",
+    "revision": "b5daee790bf7f94da74232259b4d8388dd2b80a7",
+    "remote": "onnx_int8/vieneu_v3_heads.npz",
+    "bytes": 52219622,
+    "sha256": "fb22484baa424bbb775133a6e5f0d00d6299b2b256fbe3312a864b85b9aed01e"
+  },
+  {
+    "group": "voice",
+    "path": "models/vietnamese/codec/moss_audio_tokenizer_encode.data",
+    "repo": "OpenMOSS-Team/MOSS-Audio-Tokenizer-Nano-ONNX",
+    "revision": "ceff0d0749bfb3fa2d61149794ec6feef0d1e1ae",
+    "remote": "moss_audio_tokenizer_encode.data",
+    "bytes": 44507136,
+    "sha256": "aa751265b2bab2887eac224484546b194875aa7494b607115439b3dc6b228a2c"
+  },
+  {
+    "group": "voice",
+    "path": "models/vietnamese/codec/moss_audio_tokenizer_decode_shared.data",
+    "repo": "OpenMOSS-Team/MOSS-Audio-Tokenizer-Nano-ONNX",
+    "revision": "ceff0d0749bfb3fa2d61149794ec6feef0d1e1ae",
+    "remote": "moss_audio_tokenizer_decode_shared.data",
+    "bytes": 44198912,
+    "sha256": "e69d52e0f4e84ca27850557ee54face46632d3a5a16c89bd246c7c408466dcad"
+  },
+  {
+    "group": "voice",
+    "path": "models/vietnamese/v3/onnx_update/vieneu_acoustic_cached.onnx",
+    "repo": "pnnbao-ump/VieNeu-TTS-v3-Turbo",
+    "revision": "b5daee790bf7f94da74232259b4d8388dd2b80a7",
+    "remote": "onnx_int8/vieneu_acoustic_cached.onnx",
+    "bytes": 7207223,
+    "sha256": "f631e3387c788c3d8b9a5ac5df94952af5bc4c4d1049ff8a751e76a246fff2d4"
+  },
+  {
+    "group": "voice",
+    "path": "models/vietnamese/codec/moss_audio_tokenizer_encode.onnx",
+    "repo": "OpenMOSS-Team/MOSS-Audio-Tokenizer-Nano-ONNX",
+    "revision": "ceff0d0749bfb3fa2d61149794ec6feef0d1e1ae",
+    "remote": "moss_audio_tokenizer_encode.onnx",
+    "bytes": 815775,
+    "sha256": "eadea4a645abdcf98714c7aead122ee2ce7da6e080f9f80b977cd1ca8e19473a"
+  },
+  {
+    "group": "voice",
+    "path": "models/vietnamese/codec/moss_audio_tokenizer_decode_full.onnx",
+    "repo": "OpenMOSS-Team/MOSS-Audio-Tokenizer-Nano-ONNX",
+    "revision": "ceff0d0749bfb3fa2d61149794ec6feef0d1e1ae",
+    "remote": "moss_audio_tokenizer_decode_full.onnx",
+    "bytes": 681902,
+    "sha256": "0fbbafe3fd4afa2a019af5c5ced204af6e2d1db044fa40f021525d2aee95b4ac"
+  },
+  {
+    "group": "voice",
+    "path": "models/vietnamese/codec/moss_audio_tokenizer_decode_step.onnx",
+    "repo": "OpenMOSS-Team/MOSS-Audio-Tokenizer-Nano-ONNX",
+    "revision": "ceff0d0749bfb3fa2d61149794ec6feef0d1e1ae",
+    "remote": "moss_audio_tokenizer_decode_step.onnx",
+    "bytes": 351400,
+    "sha256": "9527c86a29e1837edec1f74db57d5eeaadb3a715af3382703566460afed25855"
+  },
+  {
+    "group": "voice",
+    "path": "models/vietnamese/v3/onnx_update/vieneu_prefill.onnx",
+    "repo": "pnnbao-ump/VieNeu-TTS-v3-Turbo",
+    "revision": "b5daee790bf7f94da74232259b4d8388dd2b80a7",
+    "remote": "onnx/vieneu_prefill.onnx",
+    "bytes": 324499,
+    "sha256": "27f8b064f6b57b5448e95d095f1959588c005d614678045c2b97ecccf3b7a0f7"
+  },
+  {
+    "group": "voice",
+    "path": "models/vietnamese/v3/onnx_update/vieneu_decode_step.onnx",
+    "repo": "pnnbao-ump/VieNeu-TTS-v3-Turbo",
+    "revision": "b5daee790bf7f94da74232259b4d8388dd2b80a7",
+    "remote": "onnx/vieneu_decode_step.onnx",
+    "bytes": 306134,
+    "sha256": "bedc379cea61ea5d616312750d95ad3924e055856662d19187a889a5edc24ceb"
+  },
+  {
+    "group": "voice",
+    "path": "models/vietnamese/v3/onnx_update/tokenizer.json",
+    "repo": "pnnbao-ump/VieNeu-TTS-v3-Turbo",
+    "revision": "b5daee790bf7f94da74232259b4d8388dd2b80a7",
+    "remote": "onnx_int8/tokenizer.json",
+    "bytes": 22320,
+    "sha256": "6cc6bcbe380b8c37bd9f2514e37c5dfa3e00e122c6e3125dae5c4afe48e39158"
+  },
+  {
+    "group": "voice",
+    "path": "models/vietnamese/codec/codec_browser_onnx_meta.json",
+    "repo": "OpenMOSS-Team/MOSS-Audio-Tokenizer-Nano-ONNX",
+    "revision": "ceff0d0749bfb3fa2d61149794ec6feef0d1e1ae",
+    "remote": "codec_browser_onnx_meta.json",
+    "bytes": 17036,
+    "sha256": "3e291c883bb7d11ff2fe8e964e3e495519760358859f35c951254c7741592731"
+  },
+  {
+    "group": "voice",
+    "path": "models/vietnamese/v3/README.md",
+    "repo": "pnnbao-ump/VieNeu-TTS-v3-Turbo",
+    "revision": "b5daee790bf7f94da74232259b4d8388dd2b80a7",
+    "remote": "README.md",
+    "bytes": 15458,
+    "sha256": "5d5bb2de661fabc0e073b3b844dc131696fac3dddd5ea882d10fd9a849108eb7"
+  },
+  {
+    "group": "voice",
+    "path": "models/vietnamese/v3/LICENSE",
+    "repo": "pnnbao-ump/VieNeu-TTS-v3-Turbo",
+    "revision": "b5daee790bf7f94da74232259b4d8388dd2b80a7",
+    "remote": "LICENSE",
+    "bytes": 11357,
+    "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  {
+    "group": "voice",
+    "path": "models/vietnamese/codec/README.md",
+    "repo": "OpenMOSS-Team/MOSS-Audio-Tokenizer-Nano-ONNX",
+    "revision": "ceff0d0749bfb3fa2d61149794ec6feef0d1e1ae",
+    "remote": "README.md",
+    "bytes": 4892,
+    "sha256": "3c7b9e9ef1c8c5e5c829a077a1d32c1f7aea1668f2bf17ead318ff04bf1e6fe4"
+  },
+  {
+    "group": "voice",
+    "path": "models/vietnamese/v3/onnx_update/config.json",
+    "repo": "pnnbao-ump/VieNeu-TTS-v3-Turbo",
+    "revision": "b5daee790bf7f94da74232259b4d8388dd2b80a7",
+    "remote": "onnx_update/config.json",
+    "bytes": 2152,
+    "sha256": "17d89d414ee302a82db7b330bf57b4cdf8541569392119c81f552178cafcb79b"
+  },
+  {
+    "group": "voice",
+    "path": "models/vietnamese/v3/NOTICE",
+    "repo": "pnnbao-ump/VieNeu-TTS-v3-Turbo",
+    "revision": "b5daee790bf7f94da74232259b4d8388dd2b80a7",
+    "remote": "NOTICE",
+    "bytes": 171,
+    "sha256": "4c0d69be0767f7b813293d99c429798086fee427eb9bc90cba70bbb65d1e02d3"
+  },
+  {
+    "group": "whisper",
+    "path": "models/ggml-small-q5_1.bin",
+    "repo": "ggerganov/whisper.cpp",
+    "revision": "5359861c739e955e79d9a303bcbc70fb988958b1",
+    "remote": "ggml-small-q5_1.bin",
+    "bytes": 190085487,
+    "sha256": "ae85e4a935d7a567bd102fe55afc16bb595bdb618e11b2fc7591bc08120411bb"
+  },
+  {
+    "group": "director",
+    "path": "Qwen3.6-35B-A3B-Hebrus-ExpertMajor-v2-MLX-Affine4-G64.gguf",
+    "repo": "andreaborio/Qwen3.6-35B-A3B-Hebrus-GGUF",
+    "revision": "e002665becd2db618897effb213030fdf92e7e98",
+    "remote": "Qwen3.6-35B-A3B-DS4-ExpertMajor-v2-MLX-Affine4-G64.gguf",
+    "bytes": 20808566880,
+    "sha256": "dd17266185833a9f05531ce366fd7284ddca1ed64aa3dcf06e321e8c72c9ea3d"
+  }
+]

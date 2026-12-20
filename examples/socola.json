@@ -1,0 +1,60 @@
+{
+  "product": "Sô cô la",
+  "brand": "Nội bộ · Sô cô la",
+  "goal": "Mời xem hai cách làm đồ ngọt, làm thủ công và làm theo dây chuyền. Không diễn giải đây là hai công đoạn của cùng loại kẹo.",
+  "domain": "socola",
+  "sources": [
+    "../var/public-eval/originals/food/12653696.ogv",
+    "../var/public-eval/originals/food/36331427.webm"
+  ],
+  "seconds": 15,
+  "style": "clean",
+  "voice": null,
+  "music": true,
+  "classes": {
+    "A": "a pale cream being poured into a small metal saucepan of dark chocolate",
+    "B": "a wooden spoon stirring a glossy brown chocolate mixture in a saucepan on a stovetop",
+    "C": "a production line with rows of pale uncoated sweets moving inside a large machine",
+    "D": "many small chocolate covered domes on a conveyor belt seen at a factory"
+  },
+  "lines": [
+    {
+      "id": "hook",
+      "text": "Làm từng mẻ hay theo dây chuyền?",
+      "actions": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "id": "detail",
+      "text": "Khuấy trong nồi nhỏ",
+      "actions": [
+        "B"
+      ]
+    },
+    {
+      "id": "name",
+      "text": "Sô cô la",
+      "actions": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "id": "cta",
+      "text": "Hỏi thêm về các loại bánh",
+      "actions": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    }
+  ],
+  "ordered": []
+}

@@ -1,0 +1,62 @@
+{
+  "product": "Máy giặt qua các thời kỳ",
+  "brand": "Nội bộ · Máy giặt qua các thời kỳ",
+  "goal": "Mời xem trưng bày về máy giặt. Đối chiếu trống giặt cơ quay tay ngoài trời với mẫu cửa trước trong nhà. Không gán hiệu năng cho sản phẩm.",
+  "domain": "may-giat",
+  "sources": [
+    "../var/public-eval/products/originals/home/4130412.ogv",
+    "../var/public-eval/products/originals/home/75154700.webm"
+  ],
+  "seconds": 15,
+  "style": "clean",
+  "voice": null,
+  "music": true,
+  "classes": {
+    "A": "a person standing beside a large metal drum in an outdoor wash tub",
+    "B": "white fabric being lifted from an open metal cylinder outdoors",
+    "C": "a close view of a perforated metal washing drum and a crank",
+    "D": "indoor shot of a white front loading washing machine with a round door and control panel"
+  },
+  "lines": [
+    {
+      "id": "hook",
+      "text": "Ngày trước giặt đồ thế nào?",
+      "actions": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "id": "detail",
+      "text": "Trống giặt ngoài trời",
+      "actions": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "name",
+      "text": "Máy giặt qua các thời kỳ",
+      "actions": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "id": "cta",
+      "text": "Nhắn tin để hỏi lịch xem",
+      "actions": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    }
+  ],
+  "ordered": []
+}
